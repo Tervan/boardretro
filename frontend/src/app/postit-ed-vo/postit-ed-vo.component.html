@@ -1,0 +1,38 @@
+<div *ngIf="postitID">
+  <p class="postitText" *ngIf="getsEdited == false">
+    {{ postit }}
+  </p>
+  <div *ngIf="getsEdited == true">
+    <div
+      contenteditable="true"
+      class="postitAreaEdit"
+      [innerHTML]="postit"
+      (keydown.enter)="saveEditedPostit($event)"
+      (clickOutside)="editPostitclickoutside()"
+    ></div>
+  </div>
+  <div class="postit-icon">
+    <div class="editDelete">
+      <div class="icon-button" (click)="editPostit()">
+        <i class="material-icons">edit</i>
+      </div>
+      <div class="icon-button" (click)="deletePostit(postitID)">
+        <i class="material-icons">delete</i>
+      </div>
+    </div>
+    <div class="voten">
+      <div *ngIf="givenVotes > 0" class="icon-button" (click)="unvotePostit()">
+        <i class="material-icons">clear</i>
+      </div>
+      <div *ngIf="remVotes != 0" class="icon-button" (click)="votePostit()">
+        <i class="vote-active material-icons">thumb_up</i>
+      </div>
+      <div *ngIf="remVotes == 0" class="icon-button">
+        <i class="material-icons">thumb_up_off_alt</i>
+      </div>
+      <div>
+        <p id="voteAnzahl">{{ vote }}</p>
+      </div>
+    </div>
+  </div>
+</div>

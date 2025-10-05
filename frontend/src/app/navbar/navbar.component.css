@@ -1,0 +1,22 @@
+.example-spacer {
+  flex: 1 1 auto;
+}
+.bg-primary {
+  background-color: #0070ad !important;
+}
+
+.btn {
+  background-color: transparent;
+  border: none;
+  color: white;
+  padding: 2px 6px;
+  font-size: 25px;
+}
+
+.retro {
+  color: white;
+  font-size: 20px;
+}
+.logo-white {
+  padding-right: 15px;
+}

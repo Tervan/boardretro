@@ -1,0 +1,109 @@
+.row {
+  margin-top: -40px;
+}
+
+.board-colum {
+  float: left;
+  min-width: 22%;
+  max-width: 29.33%;
+  min-height: 75vh;
+  padding: auto;
+  text-align: center;
+  background-color: white;
+  margin: auto;
+}
+
+/* Rounded border */
+hr.rounded {
+  border-top: 4px solid #bbb;
+  border-radius: 10px;
+}
+
+#new-column-btn {
+  float: right;
+  margin-right: 20px;
+  border: 2px solid #0070ad;
+  border-radius: 20px;
+  background-color: white;
+  color: #0070ad;
+  min-width: 120px;
+}
+
+#new-column-btn:hover {
+  background: #0070ad;
+  color: white;
+}
+
+.linkButton {
+  float: right;
+  margin-right: 20px;
+  border: 2px solid #0070ad;
+  border-radius: 20px;
+  background-color: white;
+  color: #0070ad;
+  min-width: 70px;
+  min-height: 40px;
+}
+
+.linkButton:hover {
+  background: #0070ad;
+  color: white;
+}
+
+.wrapper {
+  max-height: 100vh;
+  overflow-y: auto;
+  display: flex;
+}
+
+.wrapper::-webkit-scrollbar-button {
+  background-color: darkgrey;
+  outline: 1px solid slategrey;
+}
+
+.copyIcon {
+  font-size: 1rem;
+}
+
+.copyButton {
+  width: auto;
+}
+
+.linkCol {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dropdown-toggle::after {
+  display: none;
+}
+
+.timer {
+  margin-top: 5px;
+  margin-right: 10px;
+}
+
+.link {
+  width: 15rem;
+}
+
+.backToDashboard {
+  float: left;
+  margin-left: 20px;
+  border: transparent;
+  border-radius: 20px;
+  background-color: white;
+  color: #666;
+  min-width: 70px;
+  max-height: 40px;
+}
+
+#onhover {
+  visibility: hidden;
+}
+
+.backToDashboard:hover,
+#btd:hover ~ #onhover {
+  color: #0070ad;
+  visibility: visible;
+}

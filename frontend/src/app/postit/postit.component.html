@@ -1,0 +1,58 @@
+<form #form="ngForm" (ngSubmit)="onFormSubmit(form)">
+  <div class="form-group">
+    <!--postitInput height has to adjusted maybe-->
+    <textarea
+      *ngIf="!isTextarea"
+      ngModel
+      required
+      name="text"
+      type="text"
+      class="form-control postitInput"
+      placeholder="Type postit text here ..."
+    >
+    </textarea>
+
+    <div class="buttonDesign">
+      <button
+        type="button"
+        class="btn btn-md btn-outline-primary"
+        (click)="toggleTextarea()"
+        *ngIf="isTextarea"
+      >
+        <i class="bi bi-plus"></i>
+      </button>
+
+      <button
+        type="button"
+        class="btn btn-md btn-outline-primary"
+        (click)="toggleTextarea()"
+        *ngIf="!isTextarea"
+      >
+        Close
+      </button>
+
+      <button
+        type="submit"
+        class="btn btn-md btn-outline-primary"
+        *ngIf="!isTextarea"
+      >
+        Save
+      </button>
+    </div>
+
+    <section class="section">
+      <div
+        class="postit-item"
+        [ngStyle]="{ 'background-color': color }"
+        *ngFor="let postit of postits; index as i"
+      >
+        <app-postit-ed-vo
+          [postitID]="postit.id"
+          [remVotes]="remVotes"
+          (deleted)="deletePostit($event)"
+          (confVotes)="configureVotes($event)"
+        ></app-postit-ed-vo>
+      </div>
+    </section>
+  </div>
+</form>

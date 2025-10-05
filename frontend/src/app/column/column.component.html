@@ -1,0 +1,47 @@
+<div *ngIf="columnID == 0">
+  <div id="div-input-new-column" class="colum-headline-editable">
+    <input
+      ngModel
+      required
+      name="text"
+      type="text"
+      id="input-new-column"
+      class="form-control"
+      contenteditable="true"
+      placeholder="Type column name here ..."
+      (keydown.enter)="onSaveNewColumn($event)"
+    />
+    <button
+      type="button"
+      class="close"
+      id="close-new-column"
+      (click)="loadColumns()"
+    >
+      <span aria-hidden="true">&times;</span>
+    </button>
+  </div>
+</div>
+<div *ngIf="columnID != 0">
+  <div class="colum-headline">
+    <div *ngIf="isLoggedIn()" class="column-icon-box">
+      <div class="icon-button" (click)="editColumn()">
+        <i class="material-icons">edit</i>
+      </div>
+      <div class="icon-button" (click)="deleteColumn(columnID)">
+        <i class="material-icons">delete</i>
+      </div>
+    </div>
+    <h5 *ngIf="getsEdited == false">
+      {{ title }}
+    </h5>
+    <div *ngIf="getsEdited == true">
+      <input
+        class="text-center columnTitle"
+        value="{{ title }}"
+        #columntitle
+        (keydown.enter)="saveEditedColumn($event)"
+        (clickOutside)="editColumnclickoutside()"
+      />
+    </div>
+  </div>
+</div>

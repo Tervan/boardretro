@@ -1,0 +1,45 @@
+.Minuten,
+.Sekunden {
+  margin: auto;
+  width: 2.7rem;
+  font-size: 1rem;
+}
+
+.Start,
+.Pause,
+.Reset {
+  background-color: transparent;
+  border: transparent;
+}
+
+.alarmimg,
+.playimg,
+.pauseimg,
+.resetimg {
+  color: rgb(0, 112, 173);
+}
+
+#inline {
+  display: flex;
+  width: fit-content;
+}
+.icon-button,
+.alarming {
+  font-size: 1.5rem;
+  margin-top: -2px;
+}
+
+.one,
+.two {
+  width: fit-content;
+  margin-left: 1rem;
+}
+
+.NonAdmin {
+  font-size: 2rem;
+  margin-right: 6rem;
+  font-weight: bold;
+  display: flexbox;
+  width: fit-content;
+  margin-top: -1rem;
+}

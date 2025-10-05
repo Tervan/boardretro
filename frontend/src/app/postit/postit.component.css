@@ -1,0 +1,49 @@
+.postitInput {
+  height: 60px;
+  font-size: 16px;
+}
+
+.postit-item {
+  display: block;
+  flex-direction: row;
+  font-size: 16px;
+  padding: 0 20px;
+
+  position: relative;
+  width: 100%;
+
+  margin-top: 10px;
+
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.buttonDesign {
+  display: flex;
+  justify-content: space-around;
+}
+
+.btn {
+  border: 2px solid #0070ad;
+  border-radius: 20px;
+  background-color: white;
+  color: #0070ad;
+  min-width: 20px;
+  font-size: 12px;
+}
+
+.btn:hover {
+  background: #0070ad;
+  color: white;
+}
+
+.section {
+  max-height: 60vh;
+  overflow-y: auto;
+  display: block;
+}
+
+.section::-webkit-scrollbar-track {
+  background-color: darkgrey;
+  outline: 1px solid slategrey;
+}

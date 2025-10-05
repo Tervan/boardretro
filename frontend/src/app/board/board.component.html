@@ -1,0 +1,13 @@
+<div class="text-center">
+  <h3>{{ boardName }}</h3>
+</div>
+
+<!-- call column-->
+<div>
+  <app-board-column
+    [boardID]="id"
+    [remVotes]="remVotes"
+    (confVotes)="configureVotes($event)"
+  >
+  </app-board-column>
+</div>

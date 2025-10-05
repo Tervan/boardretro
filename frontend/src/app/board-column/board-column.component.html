@@ -1,0 +1,85 @@
+<div>
+  <div class="row">
+    <button class="icon-button backToDashboard">
+      <i class="material-icons" id="btd" routerLink="/dashboard"
+        >arrow_back_ios</i
+      >
+      <a id="onhover">Back to Dashboard</a>
+    </button>
+    <div class="col-sm linkCol">
+      <div class="timer">
+        <app-timer [boardID]="boardID"></app-timer>
+      </div>
+      <div *ngIf="isLoggedIn()" ngbDropdown>
+        <button type="button" class="linkButton" ngbDropdownToggle>Link</button>
+        <div ngbDropdownMenu>
+          <div class="btn-group">
+            <input
+              class="form-control link"
+              type="text"
+              value="{{ currentURL }}"
+              readonly="readonly"
+            />
+            <button
+              ngbDropdownItem
+              class="btn btn-outline-primary copyButton"
+              ngbPopover="copy URL"
+              triggers="mouseenter:mouseleave"
+              [cdkCopyToClipboard]="currentURL"
+            >
+              <i class="material-icons copyIcon">content_copy</i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- call add-column and macke ist disable if already in use-->
+      <div *ngIf="createCAktive == true && isLoggedIn()">
+        <button
+          class="btn btn-md btn-outline-primary"
+          id="new-column-btn"
+          type="button"
+          (click)="onNewColum()"
+          disabled
+          href="#input-new-column"
+        >
+          New column
+        </button>
+      </div>
+      <!-- call add-column-->
+      <div *ngIf="createCAktive == false && isLoggedIn()">
+        <button
+          class="btn btn-md btn-outline-primary"
+          id="new-column-btn"
+          type="button"
+          (click)="onNewColum()"
+        >
+          New column
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrapper">
+  <ng-container *ngFor="let column of columnsArray; let i = index">
+    <div class="col-sm board-colum">
+      <app-column
+        [columPosition]="i"
+        [columnID]="column.id"
+        (deleted)="delete($event)"
+        (loadC)="loadColumns()"
+        (onSaveNC)="onSaveNewColumn($event)"
+      ></app-column>
+
+      <hr class="rounded" />
+      <!-- for postits-->
+      <app-postit
+        *ngIf="column.id !== 0"
+        [columPosition]="i"
+        [columnID]="column.id"
+        [remVotes]="remVotes"
+        (confVotes)="configureVotes($event)"
+      ></app-postit>
+    </div>
+  </ng-container>
+</div>

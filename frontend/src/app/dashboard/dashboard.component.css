@@ -1,0 +1,137 @@
+.buttonContainer {
+  border-radius: 20%;
+  border: dotted;
+  width: 10rem;
+  margin: auto;
+}
+
+.buttonBody {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+.createButton {
+  border-radius: 50%;
+  border: 2px solid #0070ad;
+  background: white;
+  display: flex;
+  justify-content: center;
+}
+
+.createButton:hover {
+  background-color: #0070ad;
+}
+
+.bibo {
+  font-size: 1.8rem;
+  color: #0070ad;
+}
+
+.bibo:hover {
+  color: white;
+}
+
+.cardText {
+  margin-top: -1rem;
+  font-weight: bold;
+}
+
+.voteInput {
+  width: 50px;
+  margin-left: 10px;
+}
+
+.boardList {
+  width: 85%;
+  margin: auto;
+  margin-top: 2.5rem;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+.column-item {
+  display: flex;
+  flex-direction: row;
+  font-size: 16px;
+  padding: 0 20px;
+
+  position: relative;
+
+  margin-left: -15px;
+  margin-top: 10px;
+
+  border-bottom: 1px solid #eee;
+}
+
+.footbutton {
+  text-align: center;
+  font-size: 16px;
+  flex-direction: row;
+  margin-top: 15px;
+  border: 2px solid #0070ad;
+  border-radius: 20px;
+  background-color: white;
+  color: #0070ad;
+  min-width: 120px;
+}
+
+.footbutton:hover {
+  background: #0070ad;
+  color: white;
+}
+
+.column-item .column-control-box {
+  position: absolute;
+  right: 5px;
+  display: flex;
+
+  opacity: 0;
+  visibility: hidden;
+}
+
+.column-item:hover .column-control-box {
+  opacity: 1;
+  visibility: visible;
+}
+
+.halloMsg {
+  margin-left: 8rem;
+  margin-top: 1rem;
+}
+
+.boardName:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.check-button,
+.uncheck-button,
+.column-edit-button {
+  background-color: transparent;
+  size: 90%;
+  border: transparent;
+  background-color: #f5f7f8;
+  border-radius: 10px;
+  padding: 2px 7px;
+  max-width: fit-content;
+}
+
+.uncheck-button:hover,
+.check-button:hover,
+.column-edit-button:hover {
+  background-color: #eee;
+}
+
+.close:hover {
+  cursor: pointer;
+  color: #0070ad;
+}
+
+th:hover {
+  cursor: default;
+}

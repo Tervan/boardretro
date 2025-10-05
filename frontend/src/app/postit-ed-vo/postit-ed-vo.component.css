@@ -1,0 +1,47 @@
+.postitText {
+  display: flex;
+  padding: 15px 12px;
+  background: transparent;
+  margin-bottom: -10px;
+  opacity: 100%;
+}
+
+.postit-icon {
+  display: flex;
+  justify-content: space-between;
+  opacity: 100%;
+}
+
+.editDelete {
+  display: flex;
+  opacity: 100%;
+}
+
+.voten {
+  display: flex;
+  opacity: 100%;
+}
+
+.postitAreaEdit {
+  display: inline-block;
+  border: 1px solid;
+  background: white;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  width: 100%;
+  font-size: 16px;
+}
+
+/*Capgemini Blue: #0070AD
+  Blue I: #005C8E
+  Virbrant Blue: #12ABDB */
+
+.vote-active {
+  color: #005c8e;
+  opacity: 100%;
+}
+
+#voteAnzahl {
+  margin-left: 0.5rem;
+}

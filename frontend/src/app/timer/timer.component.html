@@ -1,0 +1,57 @@
+<div class="block_container" id="inline">
+  <div *ngIf="isLoggedIn()" class="one">
+    <div (click)="toggleShow()" class="icon-button" type="checkbox">
+      <i class="bi bi-alarm-fill alarmimg"></i>
+    </div>
+  </div>
+
+  <div *ngIf="isShown" class="row container-fluid two" id="divshow">
+    <div class="box_timer" #box>
+      <input
+        class="Minuten"
+        #Min
+        type="number"
+        value="{{ minshow }}"
+        name="Minuten"
+        id="Minuten"
+        maxlength="2"
+        max="99"
+        min="0"
+      />:<input
+        class="Sekunden"
+        #Sec
+        type="number"
+        value="{{ secshow }}"
+        name="Sekunden"
+        id="Sekunden"
+        maxlength="2"
+        max="60"
+        min="0"
+      />
+      <button
+        type="button"
+        class="Start"
+        #start
+        (click)="Timer(Min.value, Sec.value)"
+      >
+        <i class="bi bi-play-circle-fill playimg"></i>
+      </button>
+      <button class="Pause" #stop (click)="stopTimer()">
+        <i class="bi bi-pause-circle-fill pauseimg"></i>
+      </button>
+      <button class="Reset" #reset (click)="resetTimer()">
+        <i class="bi bi-stop-circle-fill resetimg"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="block_container" id="inline">
+  <div class="row container-fluid two" id="divshow">
+    <div *ngIf="!isLoggedIn()" class="NonAdmin">
+      <i class="bi bi-alarm-fill alarmimg"> </i> {{ userminshow }}:{{
+        usersecshow
+      }}
+    </div>
+  </div>
+</div>
